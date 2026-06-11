@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flora dan Fauna Rawa Pasang Surut</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('background.png');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+padding:20px;
+color:white;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+background:rgba(255,255,255,.10);
+backdrop-filter:blur(12px);
+border-radius:30px;
+padding:40px;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.header{
+text-align:center;
+margin-bottom:40px;
+}
+
+.header h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.header p{
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.section-title{
+text-align:center;
+margin:50px 0 25px;
+color:#98FB98;
+font-size:32px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+border-radius:20px;
+overflow:hidden;
+cursor:pointer;
+transition:.4s;
+border:1px solid rgba(255,255,255,.15);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,.35);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:.4s;
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card-content{
+padding:20px;
+}
+
+.card-content h3{
+margin-bottom:10px;
+color:#98FB98;
+}
+
+.card-content p{
+font-size:14px;
+line-height:1.7;
+}
+
+/* MODAL */
+
+.modal{
+display:none;
+position:fixed;
+z-index:999;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.9);
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.modal-content{
+max-width:900px;
+width:100%;
+background:white;
+color:#333;
+border-radius:25px;
+overflow:hidden;
+animation:zoom .4s;
+}
+
+@keyframes zoom{
+from{
+transform:scale(.8);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+
+.modal img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.modal-body{
+padding:30px;
+}
+
+.modal-body h2{
+color:#2E7D32;
+margin-bottom:15px;
+}
+
+.modal-body p{
+line-height:1.9;
+text-align:justify;
+}
+
+.close{
+position:absolute;
+top:25px;
+right:35px;
+font-size:45px;
+color:white;
+cursor:pointer;
+}
+
+.btn-box{
+text-align:center;
+margin-top:40px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#2E7D32;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1B5E20;
+}
+
+footer{
+margin-top:40px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.2);
+padding-top:20px;
+}
+
+@media(max-width:768px){
+
+.header h1{
+font-size:35px;
+}
+
+.modal img{
+height:250px;
+}
+
+.container{
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>🌿 Flora dan Fauna Rawa Pasang Surut</h1>
+
+<p>
+Klik setiap kartu untuk melihat gambar yang lebih besar dan membaca informasi lengkap mengenai flora dan fauna yang hidup di ekosistem rawa pasang surut.
+</p>
+
+</div>
+
+<!-- FLORA -->
+
+<h2 class="section-title">🌱 Flora Rawa Pasang Surut</h2>
+
+<div class="grid">
+
+<div class="card" onclick="openModal('purun.png','Purun','Purun merupakan tumbuhan khas lahan rawa yang banyak dimanfaatkan sebagai bahan anyaman tikar, tas, topi, dan berbagai kerajinan tradisional.')">
+<img src="purun.png">
+<div class="card-content">
+<h3>Purun</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('nipah.png','Nipah','Nipah tumbuh di daerah pasang surut. Daunnya digunakan sebagai atap rumah dan buahnya dapat dimanfaatkan sebagai bahan pangan.')">
+<img src="nipah.png">
+<div class="card-content">
+<h3>Nipah</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('eceng.png','eceng','Eceng gondok adalah tumbuhan air yang mengapung di permukaan rawa, sungai, dan danau. Tumbuhan ini memiliki tangkai daun yang menggembung sehingga dapat mengapung di atas air. Eceng gondok dapat membantu menyerap zat pencemar dalam air, tetapi jika jumlahnya terlalu banyak dapat menghambat aliran air dan mengurangi kadar oksigen. Eceng gondok juga sering dimanfaatkan sebagai bahan kerajinan dan kompos.')">
+<img src="eceng.png">
+<div class="card-content">
+<h3>Eceng gondok</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('gelam.png','Gelam','Gelam merupakan tumbuhan rawa yang sering digunakan sebagai bahan bangunan dan kayu bakar.')">
+<img src="gelam.png">
+<div class="card-content">
+<h3>Gelam</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('mangrove.png','Mangrove','Mangrove berfungsi melindungi pantai dari abrasi serta menjadi habitat berbagai jenis hewan.')">
+<img src="mangrove.png">
+<div class="card-content">
+<h3>Mangrove</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('teratai.png','teratai','Teratai merupakan tumbuhan air yang hidup di perairan tenang seperti rawa dan danau. Daunnya berbentuk bulat dan mengapung di permukaan air, sedangkan bunganya memiliki warna yang indah. Teratai membantu menjaga kualitas air serta menjadi tempat berlindung bagi ikan kecil dan berbagai organisme air lainnya.')">
+<img src="teratai.png">
+<div class="card-content">
+<h3>Teratai</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('pandan.png','Pandan Berduri','Purun merupakan tumbuhan khas lahan rawa yang banyak ditemukan di Kalimantan Selatan. Tumbuhan ini tumbuh pada daerah yang selalu lembap dan tergenang air. Purun memiliki batang panjang, ramping, dan lentur sehingga sangat cocok digunakan sebagai bahan anyaman. Masyarakat memanfaatkan purun untuk membuat tikar, tas, topi, dompet, dan berbagai kerajinan tangan lainnya. Selain memiliki nilai ekonomi, purun juga berfungsi menjaga kestabilan tanah rawa serta membantu mengurangi erosi  .')">
+<img src="pandan.png">
+<div class="card-content">
+<h3>Pandan Berduri</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('kumpai.png','Pandan Berduri','Kumpai merupakan jenis rumput rawa yang banyak ditemukan di lahan basah Kalimantan. Tumbuhan ini tumbuh subur pada daerah yang tergenang air dan sering dimanfaatkan sebagai pakan ternak. Kumpai berperan penting dalam menjaga kelembapan tanah, mencegah erosi, serta menjadi tempat berlindung berbagai hewan kecil yang hidup di ekosistem rawa.')">
+<img src="kumpai.png">
+<div class="card-content">
+<h3>Kumpai</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+</div>
+
+<!-- FAUNA -->
+
+<h2 class="section-title">🦊 Fauna Rawa Pasang Surut</h2>
+
+<div class="grid">
+
+<div class="card" onclick="openModal('bekantan.png','Bekantan','Bekantan merupakan satwa endemik Kalimantan yang hidup di kawasan mangrove dan rawa pasang surut.')">
+<img src="bekantan.png">
+<div class="card-content">
+<h3>Bekantan</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('papuyu.png','papuyu','Ikan papuyu atau ikan betok merupakan ikan air tawar yang banyak ditemukan di rawa pasang surut Kalimantan. Ikan ini mampu bertahan hidup pada kondisi air yang minim oksigen karena memiliki organ pernapasan tambahan. Papuyu merupakan ikan konsumsi yang sangat digemari masyarakat karena dagingnya yang gurih dan bernilai ekonomi tinggi.')">
+<img src="papuyu.png">
+<div class="card-content">
+<h3>Ikan Papuyu</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('labilabi.png','Labi-Labi','Labi-labi adalah reptil air tawar yang hidup di sungai, rawa, dan danau. Hewan ini memiliki tempurung yang lebih lunak dibandingkan kura-kura. Labi-labi memakan ikan kecil, serangga, moluska, dan berbagai hewan air lainnya. Hewan ini berperan sebagai predator yang membantu menjaga keseimbangan ekosistem perairan rawa.')">
+<img src="labilabi.png">
+<div class="card-content">
+<h3>Labi-Labi</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('haruan.png','Ikan Haruan','Ikan haruan memiliki kandungan albumin tinggi dan banyak ditemukan di perairan rawa.')">
+<img src="haruan.png">
+<div class="card-content">
+<h3>Ikan Haruan</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('rajaudang.png','burung raja udang','Burung raja udang merupakan burung yang memiliki warna bulu cerah dan paruh panjang. Burung ini sering terlihat bertengger di dekat sungai atau rawa sambil mengamati mangsanya. Raja udang memakan ikan kecil, udang, dan serangga air. Burung ini dikenal memiliki kemampuan menyelam yang sangat cepat saat menangkap mangsa.')">
+<img src="rajaudang.png">
+<div class="card-content">
+<h3>Burung Raja Udang</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('bangau.png','Burung Bangau','Bangau merupakan burung air yang hidup di rawa dan mencari makan berupa ikan serta hewan kecil lainnya.')">
+<img src="bangau.png">
+<div class="card-content">
+<h3>Burung Bangau</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('biawak.png','Biawak Air','Biawak air merupakan reptil yang sering ditemukan di daerah rawa dan sungai.')">
+<img src="biawak.png">
+<div class="card-content">
+<h3>Biawak Air</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+<div class="card" onclick="openModal('kuntul.png','Burung Kuntul Putih','Burung kuntul putih sering terlihat di kawasan rawa untuk mencari ikan dan serangga.')">
+<img src="kuntul.png">
+<div class="card-content">
+<h3>Burung Kuntul Putih</h3>
+<p>Klik untuk melihat informasi lengkap.</p>
+</div>
+</div>
+
+</div>
+
+<div class="btn-box">
+<a href="halaman1.html" class="btn">⬅ Kembali ke Menu</a>
+</div>
+
+<footer>
+🌿 Media Pembelajaran Lahan Rawa Pasang Surut<br>
+© 2026
+</footer>
+
+</div>
+
+<!-- MODAL -->
+
+<div id="modal" class="modal">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<div class="modal-content">
+
+<img id="modalImage">
+
+<div class="modal-body">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalText"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openModal(image,title,text){
+
+document.getElementById("modal").style.display="flex";
+document.getElementById("modalImage").src=image;
+document.getElementById("modalTitle").innerHTML=title;
+document.getElementById("modalText").innerHTML=text;
+
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+
+window.onclick=function(event){
+
+let modal=document.getElementById("modal");
+
+if(event.target==modal){
+modal.style.display="none";
+}
+
+}
+
+</script>
+
+</body>
+</html>

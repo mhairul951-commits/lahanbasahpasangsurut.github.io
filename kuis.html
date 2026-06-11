@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kuis Interaktif Lahan Basah</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      background:
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400&auto=format&fit=crop');
+
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+
+      min-height: 100vh;
+
+      padding: 20px;
+
+      color: white;
+    }
+
+    .container{
+      width: 100%;
+      max-width: 1000px;
+
+      margin: auto;
+
+      background: rgba(255,255,255,0.10);
+
+      border: 1px solid rgba(255,255,255,0.18);
+
+      backdrop-filter: blur(14px);
+
+      border-radius: 30px;
+
+      padding: clamp(20px, 4vw, 45px);
+
+      box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+
+      animation: fadeIn 1s ease;
+    }
+
+    .header{
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header h1{
+      font-size: clamp(32px, 5vw, 52px);
+
+      margin-bottom: 12px;
+
+      background: linear-gradient(to right, #ffffff, #7dffb2);
+
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .header p{
+      color: #f1f1f1;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .info-box{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      background: rgba(255,255,255,0.10);
+
+      padding: 16px 22px;
+
+      border-radius: 18px;
+
+      margin-bottom: 30px;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+    }
+
+    .timer{
+      font-size: 18px;
+      font-weight: 600;
+      color: #b8ffd5;
+    }
+
+    .score-text{
+      font-size: 16px;
+    }
+
+    .question-box{
+      background: rgba(255,255,255,0.10);
+
+      border-radius: 22px;
+
+      padding: 25px;
+
+      margin-bottom: 25px;
+
+      border: 1px solid rgba(255,255,255,0.15);
+
+      transition: 0.3s;
+    }
+
+    .question-box:hover{
+      transform: translateY(-3px);
+    }
+
+    .question{
+      font-size: 20px;
+
+      margin-bottom: 20px;
+
+      line-height: 1.8;
+
+      font-weight: 500;
+    }
+
+    .options label{
+      display: block;
+
+      background: rgba(255,255,255,0.08);
+
+      padding: 15px 18px;
+
+      border-radius: 14px;
+
+      margin-bottom: 12px;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+      border: 1px solid transparent;
+    }
+
+    .options label:hover{
+      background: rgba(255,255,255,0.18);
+      border-color: #7dffb2;
+    }
+
+    input[type="radio"]{
+      margin-right: 10px;
+      accent-color: #3cb371;
+    }
+
+    .btn{
+      width: 100%;
+
+      padding: 17px;
+
+      border: none;
+
+      border-radius: 50px;
+
+      background: linear-gradient(45deg, #1b8f5a, #3cb371);
+
+      color: white;
+
+      font-size: 18px;
+
+      font-weight: 600;
+
+      cursor: pointer;
+
+      transition: 0.4s;
+
+      margin-top: 10px;
+    }
+
+    .btn:hover{
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .result{
+      margin-top: 35px;
+
+      text-align: center;
+
+      font-size: 24px;
+
+      font-weight: bold;
+
+      line-height: 1.8;
+    }
+
+    .result-box{
+      margin-top: 30px;
+
+      background: rgba(255,255,255,0.10);
+
+      padding: 25px;
+
+      border-radius: 25px;
+
+      text-align: center;
+
+      display: none;
+    }
+
+    .emoji{
+      font-size: 60px;
+      margin-bottom: 10px;
+    }
+
+    .home-button{
+      margin-top: 25px;
+      text-align: center;
+    }
+
+    .home-button a{
+      text-decoration: none;
+    }
+
+    .home-button .btn{
+      width: auto;
+      padding: 15px 35px;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to{
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 768px){
+
+      body{
+        padding: 15px;
+      }
+
+      .question{
+        font-size: 17px;
+      }
+
+      .options label{
+        font-size: 15px;
+      }
+
+      .btn{
+        font-size: 16px;
+      }
+
+      .home-button .btn{
+        width: 100%;
+      }
+
+      .info-box{
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+
+      <h1>Kuis Interaktif Lahan Basah</h1>
+
+      <p>
+        Uji pemahamanmu tentang lahan basah, rawa pasang surut,
+        rawa lebak, flora, fauna, dan pelestarian lingkungan 🌿
+      </p>
+
+    </div>
+
+    <div class="info-box">
+
+      <div class="timer">
+        ⏳ Waktu: <span id="time">05:00</span>
+      </div>
+
+      <div class="score-text">
+        📚 Total Soal: 10
+      </div>
+
+    </div>
+
+    <form id="quizForm">
+
+      <!-- SOAL 1 -->
+      <div class="question-box">
+        <div class="question">
+          1. Apa yang dimaksud dengan lahan basah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Wilayah pegunungan</label>
+          <label><input type="radio" name="q1" value="b"> Wilayah yang selalu kering</label>
+          <label><input type="radio" name="q1" value="c"> Wilayah yang tergenang air permanen atau sementara</label>
+          <label><input type="radio" name="q1" value="d"> Wilayah perkotaan</label>
+        </div>
+      </div>
+
+      <!-- SOAL 2 -->
+      <div class="question-box">
+        <div class="question">
+          2. Salah satu contoh lahan basah adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Gurun</label>
+          <label><input type="radio" name="q2" value="b"> Rawa</label>
+          <label><input type="radio" name="q2" value="c"> Pegunungan</label>
+          <label><input type="radio" name="q2" value="d"> Savana</label>
+        </div>
+      </div>
+
+      <!-- SOAL 3 -->
+      <div class="question-box">
+        <div class="question">
+          3. Rawa pasang surut dipengaruhi oleh?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Angin</label>
+          <label><input type="radio" name="q3" value="b"> Gempa bumi</label>
+          <label><input type="radio" name="q3" value="c"> Pasang dan surut air laut</label>
+          <label><input type="radio" name="q3" value="d"> Cahaya matahari</label>
+        </div>
+      </div>
+
+      <!-- SOAL 4 -->
+      <div class="question-box">
+        <div class="question">
+          4. Fungsi lahan basah bagi lingkungan adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> Menyebabkan banjir</label>
+          <label><input type="radio" name="q4" value="b"> Menyimpan cadangan air</label>
+          <label><input type="radio" name="q4" value="c"> Mengurangi oksigen</label>
+          <label><input type="radio" name="q4" value="d"> Mempercepat erosi</label>
+        </div>
+      </div>
+
+      <!-- SOAL 5 -->
+      <div class="question-box">
+        <div class="question">
+          5. Flora yang banyak ditemukan di lahan basah adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> Kaktus</label>
+          <label><input type="radio" name="q5" value="b"> Bakau</label>
+          <label><input type="radio" name="q5" value="c"> Pinus</label>
+          <label><input type="radio" name="q5" value="d"> Cemara</label>
+        </div>
+      </div>
+
+      <!-- SOAL 6 -->
+      <div class="question-box">
+        <div class="question">
+          6. Hewan yang hidup di lahan basah adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Unta</label>
+          <label><input type="radio" name="q6" value="b"> Beruang kutub</label>
+          <label><input type="radio" name="q6" value="c"> Ikan gabus</label>
+          <label><input type="radio" name="q6" value="d"> Kanguru</label>
+        </div>
+      </div>
+
+      <!-- SOAL 7 -->
+      <div class="question-box">
+        <div class="question">
+          7. Salah satu manfaat rawa bagi masyarakat adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Tempat pembuangan sampah</label>
+          <label><input type="radio" name="q7" value="b"> Sumber mata pencaharian</label>
+          <label><input type="radio" name="q7" value="c"> Penyebab kekeringan</label>
+          <label><input type="radio" name="q7" value="d"> Tempat polusi</label>
+        </div>
+      </div>
+
+      <!-- SOAL 8 -->
+      <div class="question-box">
+        <div class="question">
+          8. Rawa lebak biasanya mendapatkan air dari?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Air hujan dan luapan sungai</label>
+          <label><input type="radio" name="q8" value="b"> Air laut</label>
+          <label><input type="radio" name="q8" value="c"> Air pegunungan</label>
+          <label><input type="radio" name="q8" value="d"> Air sumur</label>
+        </div>
+      </div>
+
+      <!-- SOAL 9 -->
+      <div class="question-box">
+        <div class="question">
+          9. Upaya menjaga kelestarian lahan basah adalah?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q9" value="a"> Menebang pohon sembarangan</label>
+          <label><input type="radio" name="q9" value="b"> Membuang limbah ke sungai</label>
+          <label><input type="radio" name="q9" value="c"> Melakukan konservasi lingkungan</label>
+          <label><input type="radio" name="q9" value="d"> Membakar hutan rawa</label>
+        </div>
+      </div>
+
+      <!-- SOAL 10 -->
+      <div class="question-box">
+        <div class="question">
+          10. Mengapa lahan basah penting dijaga?
+        </div>
+
+        <div class="options">
+          <label><input type="radio" name="q10" value="a"> Karena tidak memiliki manfaat</label>
+          <label><input type="radio" name="q10" value="b"> Karena menjaga keseimbangan ekosistem</label>
+          <label><input type="radio" name="q10" value="c"> Karena menyebabkan banjir</label>
+          <label><input type="radio" name="q10" value="d"> Karena sulit dimanfaatkan</label>
+        </div>
+      </div>
+
+      <button type="button" class="btn" onclick="checkScore()">
+        🎯 Selesai & Lihat Nilai
+      </button>
+
+    </form>
+
+    <div class="result-box" id="resultBox">
+
+      <div class="emoji" id="emoji"></div>
+
+      <div class="result" id="result"></div>
+
+      <div class="home-button">
+
+        <a href="halaman1.html">
+
+          <button class="btn">
+            ⬅ Kembali Ke Menu
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    let timeLeft = 300;
+
+    let timer = setInterval(function(){
+
+      let minutes = Math.floor(timeLeft / 60);
+      let seconds = timeLeft % 60;
+
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+
+      document.getElementById("time").innerHTML =
+      `${minutes}:${seconds}`;
+
+      if(timeLeft <= 0){
+
+        clearInterval(timer);
+
+        alert("Waktu habis!");
+
+        checkScore();
+      }
+
+      timeLeft--;
+
+    },1000);
+
+    function checkScore(){
+
+      clearInterval(timer);
+
+      let answers = {
+        q1: "c",
+        q2: "b",
+        q3: "c",
+        q4: "b",
+        q5: "b",
+        q6: "c",
+        q7: "b",
+        q8: "a",
+        q9: "c",
+        q10: "b"
+      };
+
+      let score = 0;
+
+      for(let key in answers){
+
+        let selected =
+        document.querySelector(`input[name="${key}"]:checked`);
+
+        if(selected && selected.value === answers[key]){
+          score += 10;
+        }
+      }
+
+      let message = "";
+      let emoji = "";
+
+      if(score >= 90){
+
+        message = "Sangat Baik";
+        emoji = "🏆";
+
+      }else if(score >= 70){
+
+        message = "Baik";
+        emoji = "👏";
+
+      }else if(score >= 50){
+
+        message = "Cukup";
+        emoji = "🙂";
+
+      }else{
+
+        message = "Perlu Belajar Lagi";
+        emoji = "📚";
+      }
+
+      document.getElementById("result").innerHTML =
+      `
+      Nilai Anda: ${score}/100 <br>
+      ${message}
+      `;
+
+      document.getElementById("emoji").innerHTML = emoji;
+
+      document.getElementById("resultBox").style.display = "block";
+
+      window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+      });
+
+    }
+
+  </script>
+
+</body>
+</html>

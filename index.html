@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Buku Digital Lahan Basah</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:20px;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('background.png');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.container{
+
+width:100%;
+max-width:900px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.2);
+
+border-radius:35px;
+
+padding:40px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+animation:fadeIn 1s ease;
+}
+
+/* LOGO */
+
+.logo-container{
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+
+margin-bottom:20px;
+flex-wrap:wrap;
+}
+
+.logo{
+
+width:100px;
+height:100px;
+
+object-fit:contain;
+
+background:rgba(255,255,255,.15);
+
+padding:10px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.2);
+
+transition:.3s;
+}
+
+.logo:hover{
+
+transform:translateY(-5px);
+}
+
+/* NAMA KAMPUS */
+
+.kampus{
+
+margin-bottom:25px;
+}
+
+.kampus h2{
+
+font-size:28px;
+margin-bottom:5px;
+
+color:white;
+}
+
+.kampus h3{
+
+font-size:18px;
+font-weight:400;
+
+color:#9dffbf;
+}
+
+/* GAMBAR BUKU */
+
+.book{
+
+margin-bottom:25px;
+}
+
+.book img{
+
+width:280px;
+max-width:100%;
+
+filter:drop-shadow(0 10px 20px rgba(0,0,0,.4));
+
+transition:.4s;
+}
+
+.book img:hover{
+
+transform:scale(1.05);
+}
+
+/* JUDUL */
+
+h1{
+
+font-size:48px;
+
+margin-bottom:20px;
+
+background:linear-gradient(
+to right,
+#ffffff,
+#9dffbf
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.desc{
+
+max-width:750px;
+
+margin:auto;
+
+line-height:2;
+
+font-size:16px;
+
+color:#f5f5f5;
+
+margin-bottom:35px;
+
+text-align:justify;
+}
+
+/* BUTTON */
+
+.btn{
+
+display:inline-block;
+
+padding:16px 40px;
+
+background:linear-gradient(
+45deg,
+#2E7D32,
+#66BB6A
+);
+
+color:white;
+
+text-decoration:none;
+
+font-size:17px;
+
+font-weight:600;
+
+border-radius:50px;
+
+transition:.4s;
+
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 10px 20px rgba(0,0,0,.4);
+}
+
+/* FOOTER */
+
+.footer{
+
+margin-top:35px;
+
+padding-top:20px;
+
+border-top:1px solid rgba(255,255,255,.2);
+
+font-size:14px;
+
+color:#ddd;
+}
+
+/* ANIMASI */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.container{
+padding:25px;
+}
+
+.logo{
+width:80px;
+height:80px;
+}
+
+.kampus h2{
+font-size:22px;
+}
+
+.kampus h3{
+font-size:15px;
+}
+
+.book img{
+width:220px;
+}
+
+h1{
+font-size:32px;
+}
+
+.desc{
+text-align:left;
+font-size:15px;
+}
+
+.btn{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LOGO -->
+
+<div class="logo-container">
+
+<img src="Ulm.png" alt="Logo ULM" class="logo">
+
+<img src="Logo Tekpen.png" alt="Logo Teknologi Pendidikan" class="logo">
+
+</div>
+
+<!-- IDENTITAS -->
+
+<div class="kampus">
+
+<h2>Universitas Lambung Mangkurat</h2>
+
+<h3>Program Studi Teknologi Pendidikan</h3>
+
+</div>
+
+<!-- GAMBAR BUKU -->
+
+<!-- JUDUL -->
+
+<h1>Buku Digital Lahan Basah</h1>
+
+<p class="desc">
+
+Selamat datang pada media pembelajaran digital tentang
+Lahan Basah Rawa Pasang Surut. Media ini dirancang untuk
+membantu peserta didik memahami konsep lahan basah,
+karakteristik rawa pasang surut, zona-zona rawa,
+keanekaragaman flora dan fauna, manfaat lahan basah,
+serta upaya pelestarian lingkungan secara interaktif dan
+menarik. Melalui media ini diharapkan peserta didik dapat
+meningkatkan pemahaman serta kesadaran terhadap pentingnya
+ekosistem lahan basah bagi kehidupan manusia dan lingkungan.
+
+</p>
+
+<a href="halaman1.html" class="btn">
+🌿 Mulai Belajar
+</a>
+
+<div class="footer">
+
+<b>Media Pembelajaran Lahan Basah Rawa Pasang Surut</b>
+<br>
+Program Studi Teknologi Pendidikan
+<br>
+Universitas Lambung Mangkurat
+
+</div>
+
+</div>
+
+</body>
+</html>

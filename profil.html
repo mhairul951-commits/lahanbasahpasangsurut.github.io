@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profil Pengembang</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:30px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url('background.png');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* CONTAINER */
+
+.container{
+    max-width:1300px;
+    margin:auto;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 40px rgba(0,0,0,.4);
+}
+
+/* HEADER */
+
+.hero{
+    padding:60px 30px;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(46,125,50,.9),
+    rgba(102,187,106,.7)
+    );
+}
+
+.hero h1{
+    color:white;
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:white;
+    max-width:900px;
+    margin:auto;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* BUTTON */
+
+.top-btn{
+    text-align:center;
+    margin:30px;
+}
+
+.back-btn{
+    text-decoration:none;
+    color:white;
+
+    background:#2E7D32;
+
+    padding:12px 25px;
+
+    border-radius:50px;
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:#1B5E20;
+}
+
+/* PROFILE */
+
+.profile-section{
+    padding:40px;
+}
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.profile-card{
+
+    background:rgba(255,255,255,.10);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+.profile-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.profile-card img{
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid rgba(255,255,255,.25);
+
+    margin-bottom:20px;
+}
+
+.profile-card h2{
+    color:white;
+    margin-bottom:8px;
+}
+
+.profile-card h4{
+    color:#9cffb2;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.profile-card p{
+    color:#f1f1f1;
+    line-height:1.9;
+    text-align:justify;
+}
+
+/* INFO */
+
+.info-section{
+    margin-top:40px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:35px;
+}
+
+.info-section h2{
+    color:#9cffb2;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.info-section p{
+    color:white;
+    line-height:2;
+    text-align:justify;
+}
+
+/* FOOTER */
+
+.footer{
+
+    margin-top:40px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:white;
+
+    border-top:1px solid rgba(255,255,255,.15);
+}
+
+.footer h3{
+    margin-bottom:10px;
+    color:#9cffb2;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:35px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.profile-section{
+    padding:25px;
+}
+
+.info-section{
+    padding:25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="hero">
+
+        <h1>👨‍💻 Profil Pengembang</h1>
+
+        <p>
+            Media Pembelajaran Berbasis Web tentang
+            <b>Lahan Basah Rawa Pasang Surut</b>
+            yang dikembangkan sebagai inovasi media pembelajaran digital
+            untuk mendukung proses pembelajaran yang interaktif,
+            menarik, dan mudah diakses oleh peserta didik.
+        </p>
+
+    </div>
+
+    <div class="top-btn">
+        <a href="halaman1.html" class="back-btn">
+            ⬅ Kembali ke Menu
+        </a>
+    </div>
+
+    <!-- PROFIL -->
+    <div class="profile-section">
+
+        <div class="profile-grid">
+
+            <!-- Hairul -->
+            <div class="profile-card">
+
+                <img src="hairul.jpg" alt="M Hairul Jesri">
+
+                <h2>M. Hairul Jesri</h2>
+
+                <h4>Pengembang Media</h4>
+
+                <p>
+                    Bertanggung jawab dalam perancangan dan pengembangan
+                    media pembelajaran berbasis web mengenai Lahan Basah
+                    Rawa Pasang Surut. Fokus pengembangan meliputi desain
+                    antarmuka, pengelolaan sistem, pemrograman website,
+                    integrasi fitur interaktif, serta optimalisasi media
+                    agar mudah digunakan oleh peserta didik dan pendidik.
+                </p>
+
+            </div>
+
+            <!-- Lisda -->
+            <div class="profile-card">
+
+                <img src="lisda.jpg" alt="Lisdawati">
+
+                <h2>Lisdawati</h2>
+
+                <h4>Pengembang Media</h4>
+
+                <p>
+                    Bertanggung jawab dalam penyusunan materi pembelajaran,
+                    pengembangan konten edukatif, validasi isi materi,
+                    serta perancangan aktivitas pembelajaran yang sesuai
+                    dengan karakteristik peserta didik. Materi yang
+                    dikembangkan berfokus pada ekosistem lahan basah rawa
+                    pasang surut sebagai sumber belajar kontekstual.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- INFO PRODI -->
+        <div class="info-section">
+
+            <h2>🎓 Tentang Pengembang</h2>
+
+            <p>
+                Pengembang merupakan mahasiswa Program Studi Teknologi
+                Pendidikan, Fakultas Keguruan dan Ilmu Pendidikan,
+                Universitas Lambung Mangkurat. Media pembelajaran ini
+                dikembangkan sebagai bentuk inovasi pembelajaran digital
+                yang memanfaatkan teknologi web untuk meningkatkan
+                efektivitas, efisiensi, dan daya tarik proses belajar.
+            </p>
+
+            <br>
+
+            <p>
+                Melalui media ini, peserta didik dapat mempelajari konsep
+                lahan basah rawa pasang surut secara lebih interaktif
+                melalui materi, gambar, kuis, dan berbagai sumber belajar
+                digital yang terintegrasi dalam satu platform pembelajaran.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+
+        <h3>Universitas Lambung Mangkurat</h3>
+
+        <p>
+            Program Studi Teknologi Pendidikan • FKIP ULM
+        </p>
+
+        <br>
+
+        <p>
+            © 2026 Media Pembelajaran Lahan Basah Rawa Pasang Surut
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

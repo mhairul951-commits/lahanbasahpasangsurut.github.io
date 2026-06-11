@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Materi Lahan Rawa Pasang Surut</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('background.png');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+
+    background:rgba(255,255,255,.10);
+    backdrop-filter:blur(12px);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.icon{
+    width:110px;
+    height:110px;
+
+    margin:auto auto 20px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:50px;
+
+    background:linear-gradient(45deg,#2E7D32,#66BB6A);
+}
+
+.header h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.header p{
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* ACCORDION */
+
+.accordion{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.accordion-item{
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.accordion-header{
+    width:100%;
+    background:none;
+    border:none;
+
+    color:#98FB98;
+
+    font-size:22px;
+    font-weight:600;
+
+    padding:25px;
+
+    cursor:pointer;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    text-align:left;
+}
+
+.accordion-header:hover{
+    background:rgba(255,255,255,.08);
+}
+
+.icon-plus{
+    font-size:30px;
+}
+
+.accordion-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .6s ease;
+}
+
+.accordion-content p{
+    padding:0 25px 20px;
+    line-height:2;
+    text-align:justify;
+}
+
+.accordion-item.active .accordion-content{
+    max-height:1200px;
+}
+
+/* BUTTON */
+
+.button-box{
+    text-align:center;
+    margin-top:40px;
+}
+
+.btn{
+    display:inline-block;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    color:white;
+
+    border-radius:50px;
+
+    background:linear-gradient(45deg,#2E7D32,#66BB6A);
+
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:20px;
+}
+
+@media(max-width:768px){
+
+.header h1{
+    font-size:35px;
+}
+
+.accordion-header{
+    font-size:18px;
+}
+
+.container{
+    padding:25px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<div class="icon">🌿</div>
+
+<h1>Materi Lahan Rawa Pasang Surut</h1>
+
+<p>
+Klik setiap materi untuk membaca penjelasan lengkap mengenai
+lahan basah rawa pasang surut.
+</p>
+
+</div>
+
+<div class="accordion">
+
+<!-- 1 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+📖 Pengertian Lahan Basah dan Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Lahan basah merupakan wilayah yang secara alami atau buatan selalu
+atau secara berkala tergenang air, baik air tawar, air payau,
+maupun air asin. Menurut Konvensi Ramsar, lahan basah mencakup rawa,
+danau, sungai, gambut, mangrove, estuari, dan wilayah perairan dangkal lainnya.
+</p>
+
+<p>
+Rawa pasang surut adalah salah satu jenis lahan basah yang dipengaruhi
+oleh pasang dan surut air laut. Kawasan ini biasanya berada di daerah
+pesisir dan muara sungai sehingga kondisi airnya berubah mengikuti
+siklus pasang surut.
+</p>
+
+</div>
+
+</div>
+
+<!-- 2 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+🌊 Karakteristik Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Rawa pasang surut memiliki kondisi air yang dipengaruhi oleh pasang
+dan surut laut sehingga tinggi muka air dapat berubah setiap hari.
+</p>
+
+<p>
+Tanah pada rawa pasang surut umumnya berupa tanah aluvial dan gambut
+yang kaya bahan organik. Kawasan ini memiliki kelembapan tinggi,
+jaringan sungai yang banyak, dan menjadi habitat berbagai flora dan fauna.
+</p>
+
+</div>
+
+</div>
+
+<!-- 3 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+🗺️ Zona-Zona Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Berdasarkan pengaruh pasang surut, rawa pasang surut dibagi menjadi
+empat zona yaitu Zona A, B, C, dan D.
+</p>
+
+<p>
+<b>Zona A</b> selalu dipengaruhi pasang surut sepanjang tahun.
+</p>
+
+<p>
+<b>Zona B</b> hanya dipengaruhi pasang besar.
+</p>
+
+<p>
+<b>Zona C</b> tidak dipengaruhi pasang surut secara langsung tetapi masih
+dipengaruhi muka air tanah.
+</p>
+
+<p>
+<b>Zona D</b> tidak dipengaruhi pasang surut dan bergantung pada curah hujan.
+</p>
+
+</div>
+
+</div>
+
+<!-- 4 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+🌱 Flora dan Fauna Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Flora yang hidup di rawa pasang surut antara lain purun, nipah,
+gelam, mangrove, pandan rawa, eceng gondok, teratai, dan rumput kumpai.
+</p>
+
+<p>
+Fauna yang hidup di rawa pasang surut antara lain bekantan,
+ikan haruan, ikan papuyu, biawak air, labi-labi, burung bangau,
+burung kuntul putih, dan burung raja udang.
+</p>
+
+</div>
+
+</div>
+
+<!-- 5 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+🌎 Fungsi dan Manfaat Lahan Basah Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Lahan basah berfungsi sebagai penyimpan air alami, pengendali banjir,
+penyerap karbon, serta habitat berbagai jenis flora dan fauna.
+</p>
+
+<p>
+Selain itu lahan rawa pasang surut juga dimanfaatkan untuk pertanian,
+perikanan, transportasi air, dan wisata berbasis lingkungan.
+</p>
+
+</div>
+
+</div>
+
+<!-- 6 -->
+
+<div class="accordion-item">
+
+<button class="accordion-header">
+♻️ Pelestarian Lahan Basah Rawa Pasang Surut
+<span class="icon-plus">+</span>
+</button>
+
+<div class="accordion-content">
+
+<p>
+Pelestarian lahan basah penting dilakukan untuk menjaga keseimbangan
+ekosistem dan keberlanjutan sumber daya alam.
+</p>
+
+<p>
+Upaya pelestarian dapat dilakukan melalui rehabilitasi lahan,
+perlindungan kawasan konservasi, pengelolaan sumber daya secara
+berkelanjutan, serta meningkatkan kesadaran masyarakat terhadap
+pentingnya menjaga lingkungan lahan basah.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="button-box">
+
+<a href="halaman1.html" class="btn">
+⬅ Kembali ke Menu
+</a>
+
+</div>
+
+<footer>
+
+🌿 Media Pembelajaran Lahan Rawa Pasang Surut
+<br>
+© 2026
+
+</footer>
+
+</div>
+
+<script>
+
+const accordionItems =
+document.querySelectorAll('.accordion-item');
+
+accordionItems.forEach(item => {
+
+const header =
+item.querySelector('.accordion-header');
+
+header.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+const icon =
+item.querySelector('.icon-plus');
+
+if(item.classList.contains('active')){
+icon.innerHTML = "−";
+}else{
+icon.innerHTML = "+";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

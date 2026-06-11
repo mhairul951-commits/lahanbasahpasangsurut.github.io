@@ -1,0 +1,406 @@
+<!DOCTYPE html> 
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- RESPONSIVE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Deskripsi Lahan Basah</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+      background-attachment:fixed;
+
+      padding:20px;
+
+      color:white;
+    }
+
+    .container{
+      width:100%;
+      max-width:1100px;
+
+      margin:auto;
+
+      background:rgba(255,255,255,0.10);
+
+      border:1px solid rgba(255,255,255,0.18);
+
+      backdrop-filter:blur(12px);
+
+      border-radius:28px;
+
+      padding:clamp(25px,4vw,45px);
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.35);
+
+      animation:fadeIn 1s ease;
+    }
+
+    /* HEADER */
+    .header{
+      text-align:center;
+
+      margin-bottom:40px;
+    }
+
+    .header h1{
+      font-size:clamp(32px,5vw,52px);
+
+      margin-bottom:15px;
+
+      background:linear-gradient(to right,#ffffff,#8fffc3);
+
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .header p{
+      line-height:1.8;
+
+      color:#f1f1f1;
+
+      font-size:16px;
+    }
+
+    /* CARD */
+    .card{
+      background:rgba(255,255,255,0.08);
+
+      border:1px solid rgba(255,255,255,0.12);
+
+      border-radius:22px;
+
+      padding:28px;
+
+      margin-bottom:25px;
+
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+
+      background:rgba(255,255,255,0.12);
+    }
+
+    .card h2{
+      margin-bottom:18px;
+
+      font-size:28px;
+
+      color:white;
+    }
+
+    .card p{
+      line-height:2;
+
+      color:#f1f1f1;
+
+      text-align:justify;
+
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      padding-left:20px;
+    }
+
+    .card ul li{
+      margin-bottom:14px;
+
+      line-height:1.9;
+
+      color:#f5f5f5;
+    }
+
+    /* BUTTON */
+    .button-box{
+      text-align:center;
+
+      margin-top:35px;
+    }
+
+    .btn{
+      display:inline-block;
+
+      padding:15px 35px;
+
+      border-radius:50px;
+
+      text-decoration:none;
+
+      background:linear-gradient(45deg,#1b8f5a,#3cb371);
+
+      color:white;
+
+      font-weight:600;
+
+      transition:0.4s;
+
+      box-shadow:0 5px 15px rgba(0,0,0,0.25);
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+
+      background:linear-gradient(45deg,#28a36b,#49d589);
+    }
+
+    /* ANIMASI */
+    @keyframes fadeIn{
+
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      body{
+        padding:15px;
+      }
+
+      .container{
+        padding:25px;
+      }
+
+      .card{
+        padding:22px;
+      }
+
+      .card p{
+        text-align:left;
+      }
+
+      .btn{
+        width:100%;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+
+      <h1>Deskripsi Lahan Basah</h1>
+
+      <p>
+        Halaman ini berisi penjelasan lengkap mengenai lahan basah,
+        jenis-jenisnya, manfaat, flora fauna, serta pentingnya menjaga
+        kelestarian lingkungan lahan basah.
+      </p>
+
+    </div>
+
+    <!-- PENGERTIAN -->
+    <div class="card">
+
+      <h2>🌿 Pengertian Lahan Basah</h2>
+
+      <p>
+        Lahan basah merupakan wilayah daratan yang selalu atau sementara
+        tergenang oleh air, baik air tawar, air payau, maupun air laut.
+        Lahan basah menjadi salah satu ekosistem penting yang memiliki
+        banyak fungsi bagi kehidupan manusia dan makhluk hidup lainnya.
+      </p>
+
+      <p>
+        Ekosistem lahan basah meliputi rawa, hutan mangrove, danau,
+        sungai, gambut, hingga daerah pasang surut. Wilayah ini memiliki
+        tingkat kelembapan tinggi dan kaya akan keanekaragaman hayati.
+      </p>
+
+    </div>
+
+    <!-- JENIS -->
+    <div class="card">
+
+      <h2>💧 Jenis-Jenis Lahan Basah</h2>
+
+      <ul>
+
+        <li>
+          <b>Rawa Pasang Surut</b> merupakan rawa yang dipengaruhi oleh
+          pasang dan surut air laut.
+        </li>
+
+        <li>
+          <b>Rawa Lebak</b> adalah rawa yang memperoleh air dari hujan
+          dan luapan sungai.
+        </li>
+
+        <li>
+          <b>Hutan Mangrove</b> merupakan hutan yang tumbuh di wilayah
+          pesisir pantai berlumpur.
+        </li>
+
+        <li>
+          <b>Danau dan Sungai</b> termasuk bagian dari ekosistem lahan
+          basah alami yang penting bagi kehidupan.
+        </li>
+
+        <li>
+          <b>Lahan Gambut</b> merupakan lahan basah yang terbentuk dari
+          tumpukan bahan organik dalam waktu yang lama.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- MANFAAT -->
+    <div class="card">
+
+      <h2>🌎 Fungsi dan Manfaat Lahan Basah</h2>
+
+      <p>
+        Lahan basah memiliki berbagai fungsi penting bagi lingkungan,
+        masyarakat, dan makhluk hidup lainnya.
+      </p>
+
+      <ul>
+
+        <li>Menyimpan cadangan air alami.</li>
+
+        <li>Mencegah banjir dan erosi.</li>
+
+        <li>Menjadi habitat flora dan fauna.</li>
+
+        <li>Membantu menjaga keseimbangan ekosistem.</li>
+
+        <li>Menyerap karbon dan menjaga kualitas udara.</li>
+
+        <li>Menjadi sumber mata pencaharian masyarakat.</li>
+
+        <li>Mendukung sektor perikanan dan pertanian.</li>
+
+        <li>Menjadi tempat wisata dan penelitian.</li>
+
+      </ul>
+
+    </div>
+
+    <!-- FLORA DAN FAUNA -->
+    <div class="card">
+
+      <h2>🐟 Flora dan Fauna Lahan Basah</h2>
+
+      <p>
+        Ekosistem lahan basah memiliki keanekaragaman hayati yang sangat kaya.
+        Banyak tumbuhan dan hewan yang hidup dan berkembang di wilayah ini.
+      </p>
+
+      <ul>
+
+        <li>
+          <b>Flora:</b> bakau, nipah, eceng gondok, teratai, rumput rawa,
+          dan pohon galam.
+        </li>
+
+        <li>
+          <b>Fauna:</b> ikan gabus, burung air, buaya, bekantan,
+          katak, udang, dan berbagai jenis ikan rawa lainnya.
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- PELESTARIAN -->
+    <div class="card">
+
+      <h2>♻️ Upaya Pelestarian Lahan Basah</h2>
+
+      <p>
+        Kelestarian lahan basah harus dijaga agar manfaatnya dapat dirasakan
+        oleh generasi sekarang maupun generasi mendatang.
+      </p>
+
+      <ul>
+
+        <li>Tidak membuang sampah dan limbah ke sungai atau rawa.</li>
+
+        <li>Melakukan reboisasi dan penanaman mangrove.</li>
+
+        <li>Mengurangi pembakaran hutan dan lahan.</li>
+
+        <li>Melakukan konservasi lingkungan.</li>
+
+        <li>Meningkatkan kesadaran masyarakat tentang pentingnya lahan basah.</li>
+
+        <li>Menjaga habitat flora dan fauna agar tetap lestari.</li>
+
+      </ul>
+
+    </div>
+
+    <!-- KESIMPULAN -->
+    <div class="card">
+
+      <h2>📚 Kesimpulan</h2>
+
+      <p>
+        Lahan basah merupakan ekosistem penting yang memiliki banyak manfaat
+        bagi lingkungan dan kehidupan manusia. Keberadaan lahan basah perlu
+        dijaga karena berfungsi sebagai penyimpan air, habitat makhluk hidup,
+        pengendali banjir, dan penyeimbang ekosistem alam.
+      </p>
+
+      <p>
+        Dengan menjaga kelestarian lahan basah, kita turut menjaga keberlangsungan
+        kehidupan dan keseimbangan lingkungan di masa depan.
+      </p>
+
+    </div>
+
+    <!-- BUTTON -->
+    <div class="button-box">
+
+      <a href="halaman1.html" class="btn">
+         ⬅ Kembali ke Menu
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

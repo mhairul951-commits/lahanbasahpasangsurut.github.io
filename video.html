@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Video Pembelajaran Lahan Rawa Pasang Surut</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('background.png');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+padding:20px;
+color:white;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+
+background:rgba(255,255,255,.10);
+backdrop-filter:blur(12px);
+
+border-radius:30px;
+padding:40px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.header{
+text-align:center;
+margin-bottom:40px;
+}
+
+.header h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.header p{
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+
+.video-card{
+background:rgba(255,255,255,.12);
+border-radius:20px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.15);
+transition:.4s;
+}
+
+.video-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.video-container{
+position:relative;
+padding-bottom:56.25%;
+height:0;
+overflow:hidden;
+}
+
+.video-container iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:none;
+}
+
+.video-content{
+padding:20px;
+}
+
+.video-content h3{
+color:#98FB98;
+margin-bottom:10px;
+}
+
+.video-content p{
+line-height:1.8;
+font-size:14px;
+margin-bottom:15px;
+}
+
+.youtube-btn{
+display:inline-block;
+padding:10px 20px;
+background:#ff0000;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:14px;
+}
+
+.youtube-btn:hover{
+opacity:.8;
+}
+
+.btn-box{
+text-align:center;
+margin-top:40px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#2E7D32;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1B5E20;
+}
+
+footer{
+margin-top:40px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.2);
+padding-top:20px;
+}
+
+@media(max-width:768px){
+
+.header h1{
+font-size:35px;
+}
+
+.container{
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>🎥 Video Pembelajaran</h1>
+
+<p>
+Kumpulan video pembelajaran mengenai lahan basah, rawa pasang surut,
+karakteristik, pemanfaatan, serta pentingnya pelestarian ekosistem lahan basah.
+</p>
+
+</div>
+
+<div class="video-grid">
+
+<!-- VIDEO 1 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/UqnuEQpsxw0"
+allowfullscreen></iframe>
+</div>
+
+<div class="video-content">
+
+<h3>🌿 Lahan Basah Indonesia</h3>
+
+<p>
+Menjelaskan pengertian lahan basah, jenis-jenis lahan basah,
+fungsi ekologis, serta pentingnya lahan basah bagi kehidupan.
+</p>
+
+<a href="https://www.youtube.com/watch?v=UqnuEQpsxw0"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+<!-- VIDEO 2 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/nmspruOqpks"
+allowfullscreen></iframe>
+</div>
+
+<div class="video-content">
+
+<h3>🌾 Lahan Rawa Pasang Surut</h3>
+
+<p>
+Video mengenai pemanfaatan lahan rawa pasang surut sebagai sumber daya
+pertanian dan pengelolaan kawasan rawa.
+</p>
+
+<a href="https://www.youtube.com/watch?v=nmspruOqpks"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+<!-- VIDEO 3 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/2r2K3emyjak"
+allowfullscreen></iframe>
+</div>
+
+<div class="video-content">
+
+<h3>🌱 Pemanfaatan Rawa Pasang Surut</h3>
+
+<p>
+Menjelaskan bagaimana lahan rawa pasang surut dimanfaatkan untuk
+berbagai kegiatan ekonomi masyarakat.
+</p>
+
+<a href="https://www.youtube.com/watch?v=2r2K3emyjak"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+<!-- VIDEO 4 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/kVFk_PWTt7Y"
+allowfullscreen></iframe>
+</div>
+
+<div class="video-content">
+
+<h3>💧 Ekosistem Lahan Basah</h3>
+
+<p>
+Mengenal fungsi lahan basah sebagai habitat flora dan fauna serta
+perannya dalam menjaga keseimbangan lingkungan.
+</p>
+
+<a href="https://www.youtube.com/watch?v=kVFk_PWTt7Y"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+<!-- VIDEO 5 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/uNFuIu8iqPY"
+allowfullscreen></iframe>
+</div>
+
+<div class="video-content">
+
+<h3>🌊 Rawa dan Lingkungan Perairan</h3>
+
+<p>
+Video pembelajaran mengenai karakteristik rawa, siklus air,
+serta hubungan rawa dengan kehidupan manusia.
+</p>
+
+<a href="https://www.youtube.com/watch?v=uNFuIu8iqPY"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+<!-- VIDEO 6 -->
+<!-- VIDEO 6 -->
+<div class="video-card">
+
+<div class="video-container">
+<iframe
+src="https://www.youtube.com/embed/dYwDaUzR_8k"
+title="Budidaya Padi di Lahan Pasang Surut"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+
+<div class="video-content">
+
+<h3>🌾 Budidaya Padi di Lahan Pasang Surut</h3>
+
+<p>
+Contoh pemanfaatan lahan rawa pasang surut untuk kegiatan pertanian
+dan budidaya padi.
+</p>
+
+<a href="https://www.youtube.com/watch?v=dYwDaUzR_8k"
+target="_blank"
+class="youtube-btn">
+Tonton di YouTube
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pendahuluan Lahan Basah</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      min-height: 100vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      padding: 20px;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400&auto=format&fit=crop');
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .container{
+      width: 100%;
+      max-width: 950px;
+
+      background: rgba(255,255,255,0.12);
+
+      border: 1px solid rgba(255,255,255,0.2);
+
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+
+      border-radius: 28px;
+
+      padding: clamp(25px, 5vw, 50px);
+
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+
+      animation: fadeIn 1s ease;
+    }
+
+    /* ICON */
+    .icon{
+      width: clamp(90px, 10vw, 120px);
+      height: clamp(90px, 10vw, 120px);
+
+      margin: auto;
+      margin-bottom: 25px;
+
+      border-radius: 50%;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      font-size: clamp(40px, 5vw, 55px);
+
+      background: linear-gradient(45deg, #1b5e20, #43a047);
+
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+      color: white;
+    }
+
+    /* JUDUL */
+    h1{
+      text-align: center;
+
+      font-size: clamp(30px, 5vw, 52px);
+
+      margin-bottom: 25px;
+
+      line-height: 1.3;
+
+      background: linear-gradient(to right, #ffffff, #b8ffcc);
+
+      -webkit-background-clip: text;
+      background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* ISI */
+    p{
+      color: #f1f1f1;
+
+      font-size: clamp(15px, 2vw, 19px);
+
+      line-height: 2;
+
+      text-align: justify;
+
+      margin-bottom: 35px;
+    }
+
+    /* BUTTON */
+    .btn{
+      display: inline-block;
+
+      padding: 15px 35px;
+
+      border-radius: 50px;
+
+      text-decoration: none;
+
+      color: white;
+
+      font-weight: 600;
+
+      font-size: clamp(14px, 2vw, 17px);
+
+      background: linear-gradient(45deg, #1b5e20, #43a047);
+
+      transition: 0.4s;
+
+      box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    }
+
+    .btn:hover{
+      transform: translateY(-5px) scale(1.03);
+
+      background: linear-gradient(45deg, #2e7d32, #66bb6a);
+    }
+
+    .button-box{
+      text-align: center;
+    }
+
+    /* ANIMASI */
+    @keyframes fadeIn{
+      from{
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to{
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* MOBILE */
+    @media(max-width: 600px){
+
+      body{
+        padding: 15px;
+      }
+
+      .container{
+        border-radius: 22px;
+      }
+
+      p{
+        text-align: left;
+      }
+
+      .btn{
+        width: 100%;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- ICON -->
+    <div class="icon">
+      🌿
+    </div>
+
+    <!-- JUDUL -->
+    <h1>Pendahuluan</h1>
+
+    <!-- ISI -->
+    <p>
+      Lahan basah merupakan wilayah yang memiliki kandungan air tinggi,
+      baik secara permanen maupun musiman. Salah satu jenis lahan basah
+      yang banyak ditemukan di Indonesia adalah rawa pasang surut.
+      Rawa pasang surut dipengaruhi oleh naik turunnya permukaan air laut
+      sehingga menciptakan ekosistem yang unik dan kaya akan keanekaragaman hayati.
+
+      <br><br>
+
+      Ekosistem rawa pasang surut memiliki berbagai manfaat penting bagi kehidupan,
+      seperti menjaga keseimbangan lingkungan, menjadi habitat flora dan fauna,
+      menyimpan cadangan air, serta membantu mengurangi risiko banjir.
+      Selain itu, lahan basah juga memiliki nilai ekonomi bagi masyarakat
+      yang tinggal di sekitarnya.
+
+      <br><br>
+
+      Melalui buku digital ini, peserta didik diharapkan dapat memahami
+      pengertian, karakteristik, manfaat, serta pentingnya menjaga kelestarian
+      rawa pasang surut sebagai bagian dari lingkungan lahan basah Indonesia.
+      Dengan pembelajaran yang interaktif dan menarik, siswa dapat lebih mudah
+      memahami materi serta meningkatkan kepedulian terhadap lingkungan.
+    </p>
+
+    <!-- BUTTON -->
+    <div class="button-box">
+
+      <a href="halaman1.html" class="btn">
+        Kembali Ke Menu
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
